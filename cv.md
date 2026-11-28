@@ -1,6 +1,22 @@
 # Steven Kearnes
 
-[Education](#education) | [Experience](#experience) | [Community](#community-contributions) | [Publications](#publications) | [Talks](#talks)
+[Experience](#experience) | [Education](#education) | [Community](#community-contributions) | [Publications](#publications) | [Talks](#talks)
+
+## Experience
+
+### Genesis Molecular AI
+> 2026: Director, Applied ML Science, Cheminformatics<br>
+> 2025&ndash;2026: Research Fellow
+
+### Relay Therapeutics
+> 2021&ndash;2024: Director, AI Research
+
+### Google
+> 2019&ndash;2021: Senior Research Scientist<br>
+> 2018&ndash;2019: Research Scientist<br>
+> 2016&ndash;2018: Software Engineer
+
+[Google Applied Science](https://research.google/teams/applied-science/)
 
 ## Education
 
@@ -17,22 +33,6 @@
 
 * BS Biochemistry _magna cum laude_
 * Advisers: Steven Herron, Barry Willardson
-
-## Experience
-
-### Genesis Therapeutics
-> 2026&ndash;Present: Director, Applied ML Science, Cheminformatics<br>
-> 2025&ndash;2026: Research Fellow
-
-### Relay Therapeutics
-> 2021&ndash;2024: Director, AI Research
-
-### Google
-> 2019&ndash;2021: Senior Research Scientist<br>
-> 2018&ndash;2019: Research Scientist<br>
-> 2016&ndash;2018: Software Engineer
-
-[Google Applied Science](https://research.google/teams/applied-science/)
 
 ## Community Contributions
 
